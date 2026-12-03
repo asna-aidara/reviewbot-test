@@ -7,6 +7,7 @@ public final class Calculator {
   
     public int max(int a, int b) {
     int inutile = 0;
+    int inutile2 = 2;
     if (a > b) return a;
     return b;
   }
