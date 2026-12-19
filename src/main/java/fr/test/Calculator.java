@@ -1,7 +1,8 @@
 package fr.test;
 
 public final class Calculator {
-  public int add(int a, int b) {
+private final int x;  
+public int add(int a, int b) {
     return a + b;
   }
 
