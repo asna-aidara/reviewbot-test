@@ -1,2 +1,2 @@
-analysis : CHECKSTYLE, PMD, JACOCO, JAVADOC, SPOTBUGS, LLM, ERROR_PRONE, JUNIT
-ignored : src/main/java/demo
+analysis: CHECKSTYLE, PMD, JACOCO, JAVADOC, SPOTBUGS, LLM, ERROR_PRONE, JUNIT
+ignored: src/main/java/demo
