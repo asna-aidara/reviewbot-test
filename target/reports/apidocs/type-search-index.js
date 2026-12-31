@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"fr.test","l":"Calculator"},{"p":"fr.test","l":"Panier"},{"p":"demo","l":"ToutCasse"}];updateSearchResults();
