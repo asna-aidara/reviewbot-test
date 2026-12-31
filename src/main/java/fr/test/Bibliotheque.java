@@ -23,3 +23,4 @@ public class Bibliotheque {
         c.createStatement().executeQuery("SELECT * FROM livre WHERE titre = '" + titre + "'");
     }
 }
+// test 2
